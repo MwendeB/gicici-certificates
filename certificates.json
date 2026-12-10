@@ -182,5 +182,61 @@
     "dates": "30 November – 11 December 2026",
     "issued": "11 December 2026",
     "status": "valid"
+  },
+  {
+    "id": "GDH-BC-0024",
+    "name": "Favor Murugi",
+    "programme": "10-Day Digital Boot Camp",
+    "dates": "30 November – 11 December 2026",
+    "issued": "11 December 2026",
+    "status": "valid"
+  },
+  {
+    "id": "GDH-BC-0025",
+    "name": "Brian Musemi",
+    "programme": "10-Day Digital Boot Camp",
+    "dates": "30 November – 11 December 2026",
+    "issued": "11 December 2026",
+    "status": "valid"
+  },
+  {
+    "id": "GDH-BC-0026",
+    "name": "Joyous Godwin Karani",
+    "programme": "10-Day Digital Boot Camp",
+    "dates": "30 November – 11 December 2026",
+    "issued": "11 December 2026",
+    "status": "valid"
+  },
+  {
+    "id": "GDH-BC-0027",
+    "name": "Prudence Nyakio",
+    "programme": "10-Day Digital Boot Camp",
+    "dates": "30 November – 11 December 2026",
+    "issued": "11 December 2026",
+    "status": "valid"
+  },
+  {
+    "id": "GDH-BC-0028",
+    "name": "Fidel Shem",
+    "programme": "10-Day Digital Boot Camp",
+    "dates": "30 November – 11 December 2026",
+    "issued": "11 December 2026",
+    "status": "valid"
+  },
+  {
+    "id": "GDH-BC-0029",
+    "name": "Emmanuel",
+    "programme": "10-Day Digital Boot Camp",
+    "dates": "30 November – 11 December 2026",
+    "issued": "11 December 2026",
+    "status": "valid"
+  },
+  {
+    "id": "GDH-BC-0030",
+    "name": "Stephanie Mumbi",
+    "programme": "10-Day Digital Boot Camp",
+    "dates": "30 November – 11 December 2026",
+    "issued": "11 December 2026",
+    "status": "valid"
   }
 ]
