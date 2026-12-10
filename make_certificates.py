@@ -31,10 +31,10 @@ certs = []
 for i, name in enumerate(names, start=1):
     cid = f"{PREFIX}{i:04d}"
     certs.append({"id": cid, "name": name, "programme": PROGRAMME, "dates": DATES, "issued": ISSUED, "status": "valid"})
-    qr = qrcode.QRCode(border=2, box_size=12, error_correction=qrcode.constants.ERROR_CORRECT_M)
+    qr = qrcode.QRCode(border=4, box_size=12, error_correction=qrcode.constants.ERROR_CORRECT_M)
     qr.add_data(f"{base}?id={cid}")
     qr.make(fit=True)
-    qr.make_image(fill_color="#00419A", back_color="white").save(here / "qr" / f"{cid}.png")
+    qr.make_image(fill_color="black", back_color="white").save(here / "qr" / f"{cid}.png")
 
 (here / "certificates.json").write_text(json.dumps(certs, ensure_ascii=False, indent=2), encoding="utf-8")
 print(f"{len(certs)} certificates written")
