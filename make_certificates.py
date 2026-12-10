@@ -14,7 +14,7 @@ from pathlib import Path
 
 import qrcode
 
-PROGRAMME = "10-Day Digital Boot Camp"
+PROGRAMME = "10-Day Digital Bootcamp"
 DATES = "30 November – 11 December 2026"
 ISSUED = "11 December 2026"
 PREFIX = "GDH-BC-"
